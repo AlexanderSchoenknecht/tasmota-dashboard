@@ -8,6 +8,8 @@ An AI assistant can use the plugs too, but **it can only switch the ones you rel
 
 ![Dashboard with pretend plugs](docs/dashboard.png)
 
+The story behind it: [An 8-franc smart plug, and no vendor app](posts/01-no-vendor-app.md)
+
 ## What it's good for
 
 | Use | How it helps | Keep in mind |
