@@ -1,0 +1,17 @@
+# Copy this file to ~/.tasmota-dashboard/config.yaml. Every line is optional.
+
+currency: EUR
+
+# Price per kWh from a given date. Add a new row when your price changes: older days keep their old price.
+tariffs:
+  - {from: 2026-01-01, price_per_kwh: 0.30}
+
+# Used only to check the position your plugs use for sunrise and sunset.
+# home: {latitude: 52.52, longitude: 13.40}
+
+# Only if your plugs are not in the same network as this computer.
+# subnet: 192.168.1
+
+# Only if you set a web password on your plugs (the same one on all of them).
+# plug_user: admin
+# plug_password: your-password

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tasmota-dashboard"
+version = "0.1.0"
+description = "Smart plugs without the vendor app: local dashboard for Tasmota with schedules, energy costs and MCP control you release per plug"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["tasmota", "smart-plug", "home-automation", "energy-monitoring", "mcp", "3d-printing", "self-hosted"]
+authors = [{ name = "Alexander Schoenknecht" }]
+dependencies = [
+    "filelock>=3.12",
+    "mcp>=1.10,<2",
+    "pandas>=2.0",
+    "pyyaml>=6.0",
+    "requests>=2.31",
+    "streamlit>=1.50",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+tasmota-dashboard = "tasmota_dashboard.cli:main"
+tasmota-setup = "tasmota_dashboard.setup_plug:main"
+tasmota-logger = "tasmota_dashboard.logger:main"
+tasmota-mcp = "tasmota_dashboard.mcp_server:main"
+
+[tool.setuptools]
+packages = ["tasmota_dashboard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

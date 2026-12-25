@@ -1,0 +1,13 @@
+# Linux: keeps the energy logger running. Adjust the path, then:
+#   cp examples/tasmota-logger.service ~/.config/systemd/user/
+#   systemctl --user enable --now tasmota-logger
+[Unit]
+Description=Tasmota energy logger
+
+[Service]
+ExecStart=%h/tasmota-dashboard/.venv/bin/tasmota-logger --every 300
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target
