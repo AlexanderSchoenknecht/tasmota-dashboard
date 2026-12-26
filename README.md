@@ -128,7 +128,7 @@ The server has no tool to release a plug, rename it or change its schedule. Ever
 ## Limits
 
 - Made for plugs with one switch. On power strips, only the first outlet is handled.
-- Tested on a real plug with Tasmota 12.4. The tests use pretend plugs that answer like firmware 14.
+- Tested on a real plug with Tasmota 12.4. The tests use pretend plugs that answer like firmware 14. They run on Linux and Windows. Not tested on Mac.
 - Scans one network with up to 254 addresses. A plug with weak WiFi can be missed; scan again.
 - One price at a time. Day and night tariffs, or prices that change by the hour, are not supported yet.
 - The month projection is an estimate, and fixed fees from your supplier are not included.
